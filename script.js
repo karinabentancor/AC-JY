@@ -78,8 +78,9 @@
       el.textContent = lang === 'en' ? el.dataset.usd : el.dataset.uyu;
     });
 
+    // Muestra el nombre completo del idioma al que se puede cambiar
     document.querySelectorAll('.lang-toggle-btn').forEach(btn => {
-      btn.textContent = lang === 'es' ? 'EN' : 'ES';
+      btn.textContent = lang === 'es' ? 'English' : 'Español';
     });
   }
 
@@ -106,23 +107,14 @@
   document.getElementById('closeDrawer').addEventListener('click', () => drawer.classList.remove('open'));
 
   // ---------- Tabs ----------
-  const tabButtons = document.querySelectorAll('.tab-btn');
+  const navLinks = document.querySelectorAll('.navlink[data-tab]');
   const panels = document.querySelectorAll('.panel');
-  const indicator = document.getElementById('tabIndicator');
   const allTabTriggers = document.querySelectorAll('[data-tab]');
-
-  function placeIndicator(){
-    const active = document.querySelector('.tab-btn.active');
-    if(!active) return;
-    indicator.style.width = active.offsetWidth + 'px';
-    indicator.style.transform = `translateX(${active.offsetLeft}px)`;
-  }
 
   function activateTab(name, opts){
     opts = opts || {};
-    tabButtons.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
+    navLinks.forEach(b => b.classList.toggle('active', b.dataset.tab === name));
     panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
-    placeIndicator();
     if(opts.scroll !== false){
       const catalog = document.querySelector('.catalog');
       const y = catalog.getBoundingClientRect().top + window.scrollY - 0;
@@ -140,9 +132,7 @@
     });
   });
 
-  window.addEventListener('resize', placeIndicator);
-  window.addEventListener('load', placeIndicator);
-  placeIndicator();
+  activateTab('joyeria', {scroll:false});
 
   // ---------- Reveal on scroll ----------
   const io = new IntersectionObserver((entries) => {
