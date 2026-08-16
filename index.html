@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azul Curto Joyas — Plata contemporánea</title>
+<meta name="description" content="Azul Curto Joyas. Piezas de autor en plata 925. Joyería, accesorios y diseños a medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-nav" id="siteNav">
+  <a href="#top" class="brand" aria-label="Azul Curto Joyas — inicio">
+    <span class="name">Azul Curto</span>
+  </a>
+  <div class="nav-right">
+    <nav class="primary" aria-label="Navegación principal">
+      <button class="navlink" data-tab="joyeria" data-i18n="navJoyeria">Joyería</button>
+      <button class="navlink" data-tab="accesorios" data-i18n="navAccesorios">Accesorios</button>
+      <button class="navlink" data-tab="taller" data-i18n="navTaller">Taller</button>
+      <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+    </nav>
+    <button class="lang-toggle-btn mono" aria-label="Cambiar idioma / Switch language">EN</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <button class="close-drawer" id="closeDrawer">CERRAR ✕</button>
+  <button class="navlink" data-tab="joyeria" data-i18n="navJoyeria">Joyería</button>
+  <button class="navlink" data-tab="accesorios" data-i18n="navAccesorios">Accesorios</button>
+  <button class="navlink" data-tab="taller" data-i18n="navTaller">Taller</button>
+  <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+  <button class="lang-toggle-btn mono drawer-lang" aria-label="Cambiar idioma / Switch language">EN</button>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="media/jw/A02.jfif" alt="Retrato con aros de plata, luz dura y fondo oscuro">
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title" data-i18n-html="heroTitle">Joyería contemporánea<br><em>uruguaya</em>.</h1>
+      <div class="hero-row">
+        <div class="cta-row">
+          <button class="btn btn-solid" data-tab="joyeria" data-i18n="ctaVer">Ver joyería</button>
+          <button class="btn btn-outline" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MANIFESTO -->
+  <section class="seam">
+    <div class="manifesto">
+      <div class="wrap manifesto-solo">
+        <blockquote data-i18n-html="manifesto">No hacemos joyas para<br>pasar desapercibidas.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG / TABS -->
+  <section class="catalog">
+    <div class="tabbar">
+      <div class="wrap" id="tabbarWrap" style="position:relative;">
+        <button class="tab-btn active" data-tab="joyeria" data-i18n="navJoyeria">Joyería</button>
+        <button class="tab-btn" data-tab="accesorios" data-i18n="navAccesorios">Accesorios</button>
+        <button class="tab-btn" data-tab="taller" data-i18n="navTaller">Taller</button>
+        <button class="tab-btn" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+        <span class="tab-indicator" id="tabIndicator"></span>
+      </div>
+    </div>
+
+    <div class="wrap panels">
+
+      <!-- PANEL: JOYERIA -->
+      <div class="panel active" id="panel-joyeria">
+        <div class="panel-head">
+          <h3 data-i18n="navJoyeria">Joyería</h3>
+        </div>
+        <div class="gallery">
+          <article class="tile t-a">
+            <span class="tag mono" data-i18n="j1Tag">Anillos</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Filo — consultar">
+              <img loading="lazy" src="media/jw/01.jfif" alt="Anillo de plata sobre la mano, forma angular">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j1Name">Anillo Filo</div><div class="meta" data-i18n="j1Meta">Plata 925 · ajustable</div></div>
+              <div class="price mono" data-uyu="$U 3.400" data-usd="US$ 85">$U 3.400</div>
+            </div>
+          </article>
+
+          <article class="tile t-b">
+            <span class="tag mono" data-i18n="j2Tag">Aros</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Fractura — consultar">
+              <img loading="lazy" src="media/jw/02.jfif" alt="Tres pares de aros de plata en gancho">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j2Name">Aros Fractura</div><div class="meta" data-i18n="j2Meta">Plata 925 · par</div></div>
+              <div class="price mono" data-uyu="$U 2.900" data-usd="US$ 73">$U 2.900</div>
+            </div>
+          </article>
+
+          <article class="tile t-c">
+            <span class="tag mono" data-i18n="j3Tag">Collares</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Collar Línea — consultar">
+              <img loading="lazy" src="media/jw/03.jfif" alt="Collar fino de plata en primer plano">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j3Name">Collar Línea</div><div class="meta" data-i18n="j3Meta">Plata 925 · 45cm</div></div>
+              <div class="price mono" data-uyu="$U 4.100" data-usd="US$ 103">$U 4.100</div>
+            </div>
+          </article>
+
+          <article class="tile t-d">
+            <span class="tag mono" data-i18n="j4Tag">Pulseras</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Pulsera Cruda — consultar">
+              <img loading="lazy" src="media/jw/04.jfif" alt="Pulsera de plata sobre fondo oscuro">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j4Name">Pulsera Cruda</div><div class="meta" data-i18n="j4Meta">Plata 925 · rígida</div></div>
+              <div class="price mono" data-uyu="$U 3.700" data-usd="US$ 93">$U 3.700</div>
+            </div>
+          </article>
+
+          <article class="tile t-e">
+            <span class="tag mono" data-i18n="j5Tag">Anillos</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Bruta — consultar">
+              <img loading="lazy" src="media/jw/05.jfif" alt="Anillo de plata texturado en primer plano">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j5Name">Anillo Bruta</div><div class="meta" data-i18n="j5Meta">Plata 925 · textura</div></div>
+              <div class="price mono" data-uyu="$U 3.100" data-usd="US$ 78">$U 3.100</div>
+            </div>
+          </article>
+
+          <article class="tile t-f">
+            <span class="tag mono" data-i18n="j6Tag">Set</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Set Base — consultar">
+              <img loading="lazy" src="media/jw/T01.jfif" alt="Pulseras de plata exhibidas sobre soporte de madera">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="j6Name">Set Base</div><div class="meta" data-i18n="j6Meta">Plata 925 · 3 piezas combinables</div></div>
+              <div class="price mono" data-uyu="$U 8.200" data-usd="US$ 205">$U 8.200</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PANEL: ACCESORIOS -->
+      <div class="panel" id="panel-accesorios">
+        <div class="panel-head">
+          <h3 data-i18n="navAccesorios">Accesorios</h3>
+        </div>
+        <div class="gallery">
+          <article class="tile t-a">
+            <span class="tag mono" data-i18n="a1Tag">Cuero</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Bolso Talco — consultar">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1506169894395-36397e4aaee4?auto=format&fit=crop&w=1200&q=80" alt="Bolso de cuero junto a otros accesorios">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="a1Name">Bolso Talco</div><div class="meta" data-i18n="a1Meta">Cuero natural</div></div>
+              <div class="price mono" data-uyu="$U 5.600" data-usd="US$ 140">$U 5.600</div>
+            </div>
+          </article>
+
+          <article class="tile t-b">
+            <span class="tag mono" data-i18n="a2Tag">Aros</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Gota de cuero — consultar">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1573227890085-12ab5d68a170?auto=format&fit=crop&w=1200&q=80" alt="Aros de cuero en forma de gota">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="a2Name">Aros Gota</div><div class="meta" data-i18n="a2Meta">Cuero + metal</div></div>
+              <div class="price mono" data-uyu="$U 1.800" data-usd="US$ 45">$U 1.800</div>
+            </div>
+          </article>
+
+          <article class="tile t-f">
+            <span class="tag mono" data-i18n="a3Tag">Estuches</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Joyero de mano — consultar">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1528797664208-e5a8c0b98881?auto=format&fit=crop&w=1800&q=80" alt="Joyero pequeño con piezas adentro">
+            </a>
+            <div class="cap">
+              <div><div class="name" data-i18n="a3Name">Estuche AC</div><div class="meta" data-i18n="a3Meta">Para guardar</div></div>
+              <div class="price mono" data-uyu="$U 1.200" data-usd="US$ 30">$U 1.200</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PANEL: TALLER -->
+      <div class="panel" id="panel-taller">
+        <div class="panel-head">
+          <h3 data-i18n="navTaller">Taller</h3>
+        </div>
+        <div class="gallery">
+          <article class="tile t-a">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Proceso — soldadura">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1624585179018-25699030cb8f?auto=format&fit=crop&w=1200&q=80" alt="Llama de soplete en el taller">
+            </a>
+          </article>
+          <article class="tile t-b">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Proceso — banco de trabajo">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1715374033196-0ff662284a7e?auto=format&fit=crop&w=1200&q=80" alt="Manos trabajando una pieza en el banco">
+            </a>
+          </article>
+          <article class="tile t-c">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Proceso — herramienta">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1628058494685-6c2f796ac24a?auto=format&fit=crop&w=900&q=80" alt="Herramienta de plata sobre la mesa de trabajo">
+            </a>
+          </article>
+          <article class="tile t-d">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Proceso — detalle">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1659644569209-1c397e64f7c6?auto=format&fit=crop&w=900&q=80" alt="Detalle de herramienta y pieza en proceso">
+            </a>
+          </article>
+          <article class="tile t-e">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Proceso — corte">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1516652695352-6118f7cc1a07?auto=format&fit=crop&w=900&q=80" alt="Herramienta metálica sobre superficie de trabajo">
+            </a>
+          </article>
+        </div>
+      </div>
+
+      <!-- PANEL: DISEÑAMOS PARA VOS -->
+      <div class="panel" id="panel-disenamos">
+        <div class="panel-head">
+          <h3 data-i18n="navDisenamos">Diseñamos para vos</h3>
+        </div>
+
+        <div class="custom-panel">
+          <div class="custom-media">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1715374033196-0ff662284a7e?auto=format&fit=crop&w=1400&q=80" alt="Manos trabajando una pieza de joyería en el taller">
+          </div>
+
+          <div class="custom-form-wrap">
+            <h3 data-i18n="formTitle">Contanos tu idea</h3>
+
+            <form class="commission" id="commissionForm">
+              <div class="two-col">
+                <div class="field">
+                  <label for="nombre" data-i18n="labelNombre">Nombre</label>
+                  <input type="text" id="nombre" name="nombre" required autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="email" data-i18n="labelEmail">Email</label>
+                  <input type="email" id="email" name="email" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="idea" data-i18n="labelMensaje">Mensaje</label>
+                <textarea id="idea" name="idea" required data-i18n-placeholder="placeholderIdea" placeholder="Forma, tamaño, referencias..."></textarea>
+              </div>
+
+              <div class="form-foot">
+                <button type="submit" class="btn btn-solid" data-i18n="btnEnviar">Enviar</button>
+              </div>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="name">Azul Curto</span>
+        <p data-i18n="footerTagline">Joyería contemporánea. Hecha a mano.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footerContacto">Contacto</h4>
+        <a href="mailto:hola@azulcurtojoyas.com">hola@azulcurtojoyas.com</a>
+        <a href="https://instagram.com/azulcurtojoyas" target="_blank" rel="noopener">@azulcurtojoyas</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Azul Curto Joyas</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
