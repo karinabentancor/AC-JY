@@ -7,7 +7,7 @@
 <meta name="description" content="Azul Curto Joyas. Piezas de autor en plata 925. Joyería, accesorios y diseños a medida.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,12 +21,12 @@
       <button class="navlink active" data-tab="joyeria" data-i18n="navJoyeria" role="tab" aria-selected="true" aria-controls="panel-joyeria">Joyería</button>
       <button class="navlink" data-tab="accesorios" data-i18n="navAccesorios" role="tab" aria-selected="false" aria-controls="panel-accesorios">Accesorios</button>
       <button class="navlink" data-tab="taller" data-i18n="navTaller" role="tab" aria-selected="false" aria-controls="panel-taller">Taller</button>
-      <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos" role="tab" aria-selected="false" aria-controls="panel-disenamos">Diseñamos para vos</button>
+      <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos" role="tab" aria-selected="false" aria-controls="panel-disenamos">Diseñamos con vos</button>
     </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer"><span></span></span><span></span><span></span>
-      <button class="lang-toggle-btn mono" aria-label="Cambiar idioma / Switch language">English</button>
-      </span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileDrawer">
+      <span></span><span></span><span></span>
     </button>
+    <button class="lang-toggle-btn mono" aria-label="Cambiar idioma / Switch language">English</button>
   </div>
 </header>
 
@@ -35,12 +35,11 @@
   <button class="navlink" data-tab="joyeria" data-i18n="navJoyeria">Joyería</button>
   <button class="navlink" data-tab="accesorios" data-i18n="navAccesorios">Accesorios</button>
   <button class="navlink" data-tab="taller" data-i18n="navTaller">Taller</button>
-  <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+  <button class="navlink" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos con vos</button>
   <button class="lang-toggle-btn mono drawer-lang" aria-label="Cambiar idioma / Switch language">English</button>
 </div>
 
 <main id="top">
-
 
   <section class="hero">
     <div class="hero-media">
@@ -51,12 +50,11 @@
       <div class="hero-row">
         <div class="cta-row">
           <button class="btn btn-solid" data-tab="joyeria" data-i18n="ctaVer">Ver joyería</button>
-          <button class="btn btn-outline" data-tab="disenamos" data-i18n="navDisenamos">Diseñamos para vos</button>
+          <button class="btn btn-outline" data-tab="disenamos" data-i18n="ctaDisenamos">Diseñamos con vos</button>
         </div>
       </div>
     </div>
   </section>
-
 
   <section class="seam">
     <div class="manifesto">
@@ -66,19 +64,17 @@
     </div>
   </section>
 
- 
   <section class="catalog">
-
     <div class="wrap panels">
 
-      <div class="panel active" id="panel-joyeria" role="tabpanel" aria-labelledby="joyeria">
+      <div class="panel active" id="panel-joyeria" role="tabpanel" aria-labelledby="tab-joyeria">
         <div class="panel-head">
-          <h3 data-i18n="navJoyeria">Joyería</h3>
+          <h3 id="tab-joyeria" data-i18n="navJoyeria">Joyería</h3>
         </div>
         <div class="gallery">
           <article class="tile t-a">
             <span class="tag mono" data-i18n="j1Tag">Anillos</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Filo — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Filo — lo quiero">
               <img loading="lazy" src="media/jw/01.jfif" alt="Anillo de plata sobre la mano, forma angular">
             </a>
             <div class="cap">
@@ -89,7 +85,7 @@
 
           <article class="tile t-b">
             <span class="tag mono" data-i18n="j2Tag">Aros</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Fractura — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Fractura — lo quiero">
               <img loading="lazy" src="media/jw/02.jfif" alt="Tres pares de aros de plata en gancho">
             </a>
             <div class="cap">
@@ -99,19 +95,19 @@
           </article>
 
           <article class="tile t-c">
-            <span class="tag mono" data-i18n="j3Tag">Anillos</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Collar Línea — consultar">
+            <span class="tag mono" data-i18n="j3Tag">Collares</span>
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Collar Línea — lo quiero">
               <img loading="lazy" src="media/jw/03.jfif" alt="Collar fino de plata en primer plano">
             </a>
             <div class="cap">
-              <div><div class="name" data-i18n="j3Name">Anillo/div><div class="meta" data-i18n="j3Meta">Plata 925 · 45cm</div></div>
+              <div><div class="name" data-i18n="j3Name">Collar Línea</div><div class="meta" data-i18n="j3Meta">Plata 925 · 45cm</div></div>
               <div class="price mono" data-uyu="$U 4.100" data-usd="US$ 103">$U 4.100</div>
             </div>
           </article>
 
           <article class="tile t-d">
             <span class="tag mono" data-i18n="j4Tag">Pulseras</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Pulsera Cruda — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Pulsera Cruda — lo quiero">
               <img loading="lazy" src="media/jw/04.jfif" alt="Pulsera de plata sobre fondo oscuro">
             </a>
             <div class="cap">
@@ -122,7 +118,7 @@
 
           <article class="tile t-e">
             <span class="tag mono" data-i18n="j5Tag">Anillos</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Bruta — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Anillo Bruta — lo quiero">
               <img loading="lazy" src="media/jw/05.jfif" alt="Anillo de plata texturado en primer plano">
             </a>
             <div class="cap">
@@ -133,7 +129,7 @@
 
           <article class="tile t-f">
             <span class="tag mono" data-i18n="j6Tag">Set</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Set Base — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Set Base — lo quiero">
               <img loading="lazy" src="media/jw/T01.jfif" alt="Pulseras de plata exhibidas sobre soporte de madera">
             </a>
             <div class="cap">
@@ -144,15 +140,15 @@
         </div>
       </div>
 
-      <div class="panel" id="panel-accesorios" role="tabpanel" aria-labelledby="accesorios">
+      <div class="panel" id="panel-accesorios" role="tabpanel" aria-labelledby="tab-accesorios">
         <div class="panel-head">
-          <h3 data-i18n="navAccesorios">Accesorios</h3>
+          <h3 id="tab-accesorios" data-i18n="navAccesorios">Accesorios</h3>
         </div>
         <div class="gallery">
           <article class="tile t-a">
             <span class="tag mono" data-i18n="a1Tag">Cuero</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Tao — consultar">
-              <img loading="lazy" src="media/jw/A01.jfif" alt="Aros  de cuero junto a otros accesorios">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Neo — lo quiero">
+              <img loading="lazy" src="media/jw/A01.jfif" alt="Aros de cuero junto a otros accesorios">
             </a>
             <div class="cap">
               <div><div class="name" data-i18n="a1Name">Aros Neo</div><div class="meta" data-i18n="a1Meta">Cuero natural</div></div>
@@ -162,18 +158,18 @@
 
           <article class="tile t-b">
             <span class="tag mono" data-i18n="a2Tag">Aros</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Gota de cuero — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Gota — lo quiero">
               <img loading="lazy" src="media/jw/A02.jfif" alt="Aros de cuero en forma de gota">
             </a>
             <div class="cap">
               <div><div class="name" data-i18n="a2Name">Aros Gota</div><div class="meta" data-i18n="a2Meta">Cuero + metal</div></div>
-              <div class="price mono" data-uyu="$U 1.800" data-usd="US$ 45">$U 3.800</div>
+              <div class="price mono" data-uyu="$U 1.800" data-usd="US$ 45">$U 1.800</div>
             </div>
           </article>
 
           <article class="tile t-f">
             <span class="tag mono" data-i18n="a3Tag">Aros</span>
-            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros Tao — consultar">
+            <a href="#panel-disenamos" data-tab="disenamos" aria-label="Aros EWE — lo quiero">
               <img loading="lazy" src="media/jw/A03.jfif" alt="Aros de cuero en forma de gota">
             </a>
             <div class="cap">
@@ -184,10 +180,9 @@
         </div>
       </div>
 
-
-      <div class="panel" id="panel-taller" role="tabpanel" aria-labelledby="taller">
+      <div class="panel" id="panel-taller" role="tabpanel" aria-labelledby="tab-taller">
         <div class="panel-head">
-          <h3 data-i18n="navTaller">Taller</h3>
+          <h3 id="tab-taller" data-i18n="navTaller">Taller</h3>
         </div>
         <div class="gallery">
           <article class="tile t-a">
@@ -218,9 +213,9 @@
         </div>
       </div>
 
-      <div class="panel" id="panel-disenamos" role="tabpanel" aria-labelledby="disenamos">
+      <div class="panel" id="panel-disenamos" role="tabpanel" aria-labelledby="tab-disenamos">
         <div class="panel-head">
-          <h3 data-i18n="navDisenamos">Diseñamos para vos</h3>
+          <h3 id="tab-disenamos" data-i18n="navDisenamos">Diseñamos con vos</h3>
         </div>
 
         <div class="custom-panel">
@@ -268,7 +263,6 @@
       <div class="footer-brand">
         <span class="name">Azul Curto</span>
         <p data-i18n="footerTagline">Joyería contemporánea.</p>
-           
       </div>
       <div class="footer-col">
         <h4 data-i18n="footerContacto">Contacto</h4>
@@ -303,7 +297,7 @@
       <p class="lb-desc"></p>
       <div class="lb-foot">
         <span class="price mono lb-price"></span>
-        <a href="#panel-disenamos" data-tab="disenamos" class="btn btn-solid" data-close>Consultar</a>
+        <a href="#panel-disenamos" data-tab="disenamos" class="btn btn-solid" data-close data-i18n="lbQuiero">Lo quiero</a>
       </div>
     </div>
   </div>
