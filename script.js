@@ -175,3 +175,64 @@ ${currentLang === 'es' ? 'Enviado desde el sitio de Azul Curto Joyas' : 'Sent fr
     setTimeout(() => { status.textContent = dict.formFallback + CONTACT_EMAIL; }, 2500);
   });
 })();
+
+(function(){
+  const lightbox = document.getElementById('lightbox');
+  if(!lightbox) return;
+  const lbImgs = lightbox.querySelectorAll('.lb-img');
+  const lbDots = lightbox.querySelectorAll('.lb-dot');
+  const lbTag  = lightbox.querySelector('.lb-tag');
+  const lbName = lightbox.querySelector('.lb-name');
+  const lbMeta = lightbox.querySelector('.lb-meta');
+  const lbDesc = lightbox.querySelector('.lb-desc');
+  const lbPrice= lightbox.querySelector('.lb-price');
+
+  function openLightbox(tile){
+    const imgs = [tile.dataset.img1, tile.dataset.img2, tile.dataset.img3].filter(Boolean);
+    lbImgs.forEach((img,i)=>{
+      img.src = imgs[i] || imgs[0] || '';
+      img.classList.toggle('active', i===0);
+    });
+    lbDots.forEach((dot,i)=>{
+      dot.classList.toggle('active', i===0);
+      dot.style.display = imgs[i] ? '' : 'none';
+    });
+    lbTag.textContent   = tile.querySelector('.tag')?.textContent || '';
+    lbName.textContent  = tile.querySelector('.name')?.textContent || '';
+    lbMeta.textContent  = tile.querySelector('.meta')?.textContent || '';
+    lbPrice.textContent = tile.querySelector('.price')?.textContent || '';
+    lbDesc.textContent  = tile.dataset.desc || '';
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('#panel-joyeria .tile, #panel-accesorios .tile').forEach(tile=>{
+    tile.addEventListener('click', function(e){
+      e.preventDefault();
+      openLightbox(tile);
+    });
+  });
+
+  lightbox.querySelectorAll('[data-close]').forEach(el=>{
+    el.addEventListener('click', closeLightbox);
+  });
+
+  document.addEventListener('keydown', e=>{
+    if(e.key === 'Escape') closeLightbox();
+  });
+
+  lbDots.forEach(dot=>{
+    dot.addEventListener('click', ()=>{
+      const idx = +dot.dataset.idx;
+      lbImgs.forEach((img,i)=> img.classList.toggle('active', i===idx));
+      lbDots.forEach((d,i)=> d.classList.toggle('active', i===idx));
+    });
+  });
+})();
